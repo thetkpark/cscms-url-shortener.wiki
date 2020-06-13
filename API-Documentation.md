@@ -22,3 +22,22 @@ Respond Body:
    "shortUrl": <6 letter of shorten url>
 }
 ```
+---
+
+## Retrieve an original URL from shorten URL
+Route: `/api/originalUrl`
+
+Method: `GET`
+
+Request Query Params: 
+  - url=`Required`
+
+
+Respond Status: 200
+
+Respond Body: 
+```json
+{ 
+   "url": <Original URL>
+}
+```
