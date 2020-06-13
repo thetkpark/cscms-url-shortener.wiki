@@ -1,4 +1,4 @@
-# API Documentation
+
 > To use the API to create a shorten URL or retrieve the original URL from the shorten one.
 ## Create new shorten URL
 Route: `/api/newUrl`
